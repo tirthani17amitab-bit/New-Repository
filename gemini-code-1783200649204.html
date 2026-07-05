@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amitab Tirthani | Finance & Compliance Portfolio</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #2563eb;
+            --text-dark: #334155;
+            --text-light: #64748b;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .profile-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .profile-title {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .profile-subtitle {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-links {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .contact-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: color 0.3s;
+        }
+
+        .contact-links a:hover {
+            color: var(--secondary);
+        }
+
+        section {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--bg-light);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--bg-light);
+            padding: 1.5rem;
+            border-radius: 6px;
+            border-left: 4px solid var(--secondary);
+        }
+
+        .card h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .timeline-item {
+            margin-bottom: 2rem;
+            position: relative;
+            padding-left: 1.5rem;
+            border-left: 2px solid #e2e8f0;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 6px;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--secondary);
+        }
+
+        .job-title {
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .company-date {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        ul {
+            padding-left: 1.2rem;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #dbeafe;
+            color: var(--secondary);
+            padding: 0.25rem 0.75rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .profile-title { font-size: 2rem; }
+            section { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="profile-container">
+            <h1 class="profile-title">Amitab Tirthani</h1>
+            <p class="profile-subtitle">Finance & Compliance Assistant | ACCA Candidate</p>
+            <div class="contact-links">
+                <a href="mailto:tirthani17amitab@gmail.com"><i class="fas fa-envelope"></i> tirthani17amitab@gmail.com</a>
+                <a href="tel:+447767941402"><i class="fas fa-phone"></i> +44 7767941402</a>
+                <a href="https://linkedin.com/in/amitab-tirthani-57a934150" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <span><i class="fas fa-map-marker-alt"></i> London, UK</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section id="summary">
+            <h2><i class="fas fa-user"></i> Professional Summary</h2>
+            <p>Finance and Compliance Assistant with 2+ years of UK experience managing payroll, accounts payable/receivable, audit support, and financial reporting using Xero and Sage. Experienced in bank reconciliations, cash flow monitoring, regulatory compliance, and internal controls within fast-paced environments. Leveraging a strong analytical background with a Master’s in FinTech and expertise in Excel, SQL, and financial modelling to support data-driven financial controls.</p>
+        </section>
+
+        <section id="qualifications">
+            <h2><i class="fas fa-graduation-cap"></i> Professional Qualifications & Education</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>ACCA Qualification</h3>
+                    <p>Progressing through the Applied Skills level; currently studying Financial Reporting (FR).</p>
+                    <span class="badge">In Progress</span>
+                </div>
+                <div class="card">
+                    <h3>MSc in FinTech & Financial Markets</h3>
+                    <p>Nottingham Trent University (2022 – 2023)</p>
+                    <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 0.5rem;">Key modules: Programming & Data Analytics, Blockchain, Investment Valuation, Regulatory Compliance.</p>
+                </div>
+                <div class="card">
+                    <h3>Bachelor’s in Finance</h3>
+                    <p>University of Mumbai (Graduated 2022)</p>
+                    <span class="badge">Grade: A</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2><i class="fas fa-briefcase"></i> Professional Experience</h2>
+            
+            <div class="timeline-item">
+                <div class="job-title">Finance and Compliance Assistant</div>
+                <div class="company-date">Harley Health Village, London, UK | Mar 2024 – Present</div>
+                <ul>
+                    <li>Manage accounts payable for 40+ suppliers, ensuring timely payments and 100% accuracy in reconciliations.</li>
+                    <li>Ensure regulatory compliance across financial operations, supporting internal and external audits with zero compliance deviations.</li>
+                    <li>Oversee payroll for staff, ensuring accurate and timely monthly disbursements.</li>
+                    <li>Monitor supplier expenses and trends to identify cost-saving initiatives.</li>
+                </ul>
+            </div>
+
+            <div class="timeline-item">
+                <div class="job-title">Finance and Data Analyst Intern</div>
+                <div class="company-date">Risidio, London, UK | Sept 2023 – Jan 2024</div>
+                <ul>
+                    <li>Analysed financial and operational data to identify performance trends and risks.</li>
+                    <li>Built financial models for Web3 and decentralised finance applications using Excel, SQL, and BI tools.</li>
+                </ul>
+            </div>
+
+            <div class="timeline-item">
+                <div class="job-title">Finance Analyst</div>
+                <div class="company-date">ProprHome, Lisbon, Portugal | Apr 2023 – May 2023</div>
+                <ul>
+                    <li>Developed financial models and used data analytics tools to prepare reports and communicate market recommendations.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2><i class="fas fa-tools"></i> Core Skills & Core Tools</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Financial Controls</h3>
+                    <p>Financial reporting, budgeting, forecasting, payroll administration, AP/AR control, cash flow management.</p>
+                </div>
+                <div class="card">
+                    <h3>Compliance & Audit</h3>
+                    <p>Regulatory compliance, audit support, internal controls implementation, Tax and VAT compliance.</p>
+                </div>
+                <div class="card">
+                    <h3>Systems & Data</h3>
+                    <p>Sage, Xero, QuickBooks, Advanced Excel, SQL, Python for financial modelling, ERP systems.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements">
+            <h2><i class="fas fa-award"></i> Certifications & Achievements</h2>
+            <ul>
+                <li><strong>Data Analytics Essentials</strong> — Cisco Networking Academy</li>
+                <li><strong>Bloomberg Market Concepts (BMC)</strong> — Bloomberg LP</li>
+                <li><strong>Corporate Finance: ESG</strong> — Environmental, Social, and Governance Frameworks Course</li>
+                <li>Supported financial audits with zero compliance deviations and timely document production.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Amitab Tirthani. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
